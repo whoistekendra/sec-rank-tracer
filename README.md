@@ -61,11 +61,7 @@ To preview the production build locally:
 npm run preview
 ```
 
-# 🚀 SEO Rank Tracker
-
-AI-powered SEO analyzer built with **React, Vite, TypeScript, and Tailwind CSS**. It helps users audit website SEO, analyze keywords, check performance, and get actionable optimization suggestions.
-
----
+-
 
 ## 🌐 Live Demo
 
@@ -75,15 +71,7 @@ AI-powered SEO analyzer built with **React, Vite, TypeScript, and Tailwind CSS**
 
 ---
 
-## 📸 Screenshots
 
-### Dashboard
-
-![Dashboard](./screenshots/dashboard.png)
-
-### SEO Audit Result
-
-![Audit](./screenshots/audit.png)
 
 ---
 
